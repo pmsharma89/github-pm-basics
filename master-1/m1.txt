@@ -1,1 +1,6 @@
 m1
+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
+
+git push https://pmsharma89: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@github.com/pmsharma89/github-pm-basics.git master
+
+printf "protocol=https\nhost=github.com\nusername=pmsharma89\npassword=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\n" | git credential-osxkeychain store
